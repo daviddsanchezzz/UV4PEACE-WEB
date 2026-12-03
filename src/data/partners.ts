@@ -13,6 +13,7 @@ export interface Partner {
 
 export const partners: Partner[] = [
   { id: 'un-symphony-orchestra', name: 'UN Symphony Orchestra', logo: '/logos/partners/un-symphony-orchestra.png', url: '', tier: 'partner', active: true, order: 0 },
+  { id: 'lladro', name: 'Lladró', logo: '/logos/partners/lladro.png', url: 'https://www.lladro.com', tier: 'partner', active: true, order: 1 },
   { id: 'un-women', name: 'UN Women', logo: null, url: '', tier: 'partner', active: true, order: 1 },
   { id: 'ngo-csw-new-york', name: 'NGO CSW New York', logo: null, url: '', tier: 'partner', active: true, order: 2 },
   { id: 'coalition-for-the-un-we-need', name: 'Coalition for the UN We Need', logo: null, url: '', tier: 'partner', active: true, order: 3 },

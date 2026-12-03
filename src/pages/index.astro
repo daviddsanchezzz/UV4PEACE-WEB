@@ -1,5 +1,7 @@
 ---
 import heroPhoto from '../assets/fotos/14-home-hero-saludo-final_IMG_5460.jpg';
+import elisaVegas from '../assets/fotos/gwim-2027-elisa-vegas.jpg';
+import { Image } from 'astro:assets';
 import { site } from '../data/site';
 import Base from '../layouts/Base.astro';
 import ClassicPage from '../components/classic/ClassicPage.astro';
@@ -47,8 +49,21 @@ const org = {
     <div class="mt-6"><LogoCarousel /></div>
 
     <section class="mt-20 rounded-card bg-surface-soft px-[clamp(24px,4vw,56px)] py-[clamp(32px,4vw,56px)]">
-      <h2 class="t-h2 text-navy">Global Women in Music 2027</h2>
-      <p class="lede mt-4 max-w-[820px] text-ink">We are excited to announce that the Global Women in Music 2027 concert, our fifth edition, is on the way. Stay tuned, it's coming soon!</p>
+      <div class="grid items-center gap-8 lg:grid-cols-[1.4fr_1fr] lg:gap-14">
+        <div>
+          <h2 class="t-h2 text-navy">Global Women in Music 2027</h2>
+          <div class="body mt-5 flex flex-col gap-4 text-ink">
+            <p class="lede text-navy">On November 11th, UV4P presented the 5th Edition of Global Women in Music at the Lladró flagship store in NY.</p>
+            <p>In the presence of the Consul of Spain in NY, Lladró will be joining our supporting partners for this huge milestone in the history of our groundbreaking initiative, Global Women in Music.</p>
+            <p><strong class="font-medium uppercase tracking-[0.04em] text-navy">Save the date:</strong> The concert will be held on <strong class="font-medium text-navy">March 12, 2027</strong>, at the Skirball Performing Arts Center, during the upcoming CSW71, under the baton of Venezuelan / Spanish conductor Elisa Vegas.</p>
+          </div>
+          <a href="https://tickets.nyu.edu/overview/globalwomen2027" target="_blank" rel="noopener" class="btn btn-primary mt-8">Get tickets</a>
+        </div>
+        <figure class="mx-auto w-full max-w-[380px]">
+          <Image src={elisaVegas} alt="Conductor Elisa Vegas holding a baton" widths={[380, 760]} sizes="(min-width: 1024px) 380px, 90vw" class="aspect-[4/5] w-full rounded-card object-cover object-top" />
+          <figcaption class="mt-3 text-center text-[14px] text-ink-muted">Maestra Elisa Vegas, conductor of GWIM 2027</figcaption>
+        </figure>
+      </div>
     </section>
 
     <section class="mt-20">
